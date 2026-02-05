@@ -1,3 +1,9 @@
+--
+vim.api.nvim_create_autocmd({"BufRead","BufNewFile"}, {
+	pattern = "*.tex",
+	command = ":silent set wrap"
+})
+
 -- Compile LaTeX documents on save
 vim.api.nvim_create_autocmd("BufWritePost", {
 	pattern = "*.tex",

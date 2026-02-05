@@ -5,4 +5,9 @@ return {
 	},
     lazy = false,
     priority = 49,
+    opts = {
+        latex = {
+            enable = false
+        }
+    }
 }
