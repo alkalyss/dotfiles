@@ -1,7 +1,7 @@
 -- Git diff, signs and hunk management
 return {
 	"lewis6991/gitsigns.nvim",
-	init = function ()
+	init = function()
 		vim.keymap.set("n", "<leader>hp", ":Gitsigns preview_hunk<cr>", {desc="[H]unk [P]review"})
 		vim.keymap.set("n", "<leader>hs", ":Gitsigns stage_hunk<cr>", {desc="[H]unk [S]tage"})
 		vim.keymap.set("n", "<leader>hu", ":Gitsigns undo_stage_hunk<cr>", {desc="[H]unk [U]ndo stage"})

@@ -1,0 +1,13 @@
+{
+  "Figure:Custom": {
+    "prefix": "figure:custom",
+    "body": [
+      "\\begin{figure}[h]",
+      "\t\\centering",
+      "\t\\includegraphics[width=0.95\\textwidth]{$1}",
+      "\t\\caption{$2}\\label{fig:$3}",
+      "\\end{figure}",
+      "$0"
+    ]
+  }
+}

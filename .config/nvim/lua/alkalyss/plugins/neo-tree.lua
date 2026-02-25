@@ -22,8 +22,8 @@ return {
 			hijack_netrw_behavior = "open_current",
 		},
 	},
-	init = function ()
-		vim.keymap.set('n', '<leader>t', function ()
+	init = function()
+		vim.keymap.set("n", '<leader>t', function ()
 			local reveal_file = vim.fn.expand("%:p")
 			if (reveal_file == '') then
 				reveal_file = vim.fn.getcwd()

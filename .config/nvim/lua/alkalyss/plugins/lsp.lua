@@ -16,7 +16,6 @@ return {
 			'neovim/nvim-lspconfig',
 
 			'nvim-telescope/telescope.nvim',
-			-- 'hrsh7th/nvim-cmp',
 			"saghen/blink.cmp",
 
 			'Decodetalkers/csharpls-extended-lsp.nvim',

@@ -1,7 +1,6 @@
 return {
 	'sheerun/vim-polyglot', -- Syntax highlighting and filetype recognition
 	'tpope/vim-commentary', -- Easy commenting
-	{ 'echasnovski/mini.surround', version = '*', opts = {} }, -- Surround text objects with characters
 	'tpope/vim-eunuch', -- Unix helpers
 	'tpope/vim-fugitive', -- Git integration
 	'godlygeek/tabular', -- Allign items

@@ -1,3 +1,4 @@
+-- Markdown preview
 return {
     "OXY2DEV/markview.nvim",
 	dependencies = {

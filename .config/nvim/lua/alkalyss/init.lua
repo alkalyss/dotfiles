@@ -15,10 +15,13 @@ require("alkalyss.core.options")
 
 require("lazy").setup({
 	spec = "alkalyss.plugins",
-	change_detection = { notify = false },
-	checker = {
+	change_detection = {
 		enabled = true,
 		notify = false,
+	},
+	checker = {
+		enabled = true,
+		notify = true,
 	},
 	install = {
 		colorscheme = { "catppuccin" }

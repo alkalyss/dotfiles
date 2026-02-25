@@ -1,3 +1,4 @@
+-- Search and status
 return {
 	'nvim-telescope/telescope.nvim',
 	dependencies = {
@@ -8,8 +9,6 @@ return {
 	},
 	init = function()
 		local telescope = require('telescope.builtin')
-
-		local is_inside_work_tree = {}
 
 		vim.keymap.set('n', '<leader>ff', telescope.find_files, {desc = "[F]ind [F]ile"})
 		vim.keymap.set('n', '<leader>fg', telescope.live_grep, {desc = "[F]ind with [G]rep"})

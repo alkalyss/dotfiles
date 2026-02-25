@@ -1,3 +1,4 @@
+-- Linter
 return {
 	"jay-babu/mason-null-ls.nvim",
 	event = { "BufReadPre", "BufNewFile" },
