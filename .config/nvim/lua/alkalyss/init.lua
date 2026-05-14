@@ -16,7 +16,7 @@ require("alkalyss.core.options")
 require("lazy").setup({
 	spec = "alkalyss.plugins",
 	change_detection = {
-		enabled = true,
+		enabled = false,
 		notify = false,
 	},
 	checker = {
