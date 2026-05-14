@@ -10,8 +10,10 @@
   },
   "OPEN_ON_STARTUP": false,
   "SKIP_HOST_UPDATE": true,
-  "BACKGROUND_COLOR": "#121214",
+  "BACKGROUND_COLOR": "#000000",
   "offloadAdmControls": true,
   "enableHardwareAcceleration": true,
-  "asyncVideoInputDeviceInit": false
+  "asyncVideoInputDeviceInit": false,
+  "enableLibOpenH264Electron": false,
+  "openH264Enabled": true
 }
