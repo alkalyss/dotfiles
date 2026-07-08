@@ -7,7 +7,7 @@ hl.config({
 
 	render = {
 		cm_auto_hdr = 1,
-		cm_sdr_eotf = 1,
+		cm_sdr_eotf = 0,
 		-- direct_scanout = 0,
 	},
 
