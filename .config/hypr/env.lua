@@ -20,4 +20,3 @@ hl.env("XDG_SESSION_DESKTOP", "Hyprland")
 hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
 
 hl.env("DXVK_HDR", "1")
-hl.env("ENABLE_HDR_WSI", "1")
