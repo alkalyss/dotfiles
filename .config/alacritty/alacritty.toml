@@ -33,3 +33,8 @@ opacity = 0.8
 import = [
 	"~/.config/alacritty/catppuccin-mocha.toml",
 ]
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\u001B\r"
