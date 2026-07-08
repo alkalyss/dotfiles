@@ -29,7 +29,8 @@ hl.config({
 })
 
 hl.device({
-	name = "cirq1080:00-0488:1054-touchpad",
+	name = "elan06fa:00-04f3:3293-touchpad",
+	sensitivity = 0.1,
 	accel_profile = "adaptive"
 })
 
