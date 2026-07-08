@@ -18,6 +18,7 @@ hl.bind(mainMod .. "+ S", hl.dsp.exec_cmd("steam"))
 hl.bind(mainMod .. "+ D", hl.dsp.exec_cmd("discord"))
 hl.bind(mainMod .. "+ X", hl.dsp.exec_cmd("xournalpp"))
 hl.bind(mainMod .. "+ O", hl.dsp.exec_cmd("obsidian"))
+hl.bind("SUPER + SHIFT + S", hl.dsp.exec_cmd("hyprshot -m output -m active"))
 hl.bind("Print", hl.dsp.exec_cmd("hyprshot -m output -m active"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("hyprshot -z -m region"))
 hl.bind("CTRL + Print", hl.dsp.exec_cmd("hyprshot -z -m window"))
@@ -42,8 +43,8 @@ hl.bind(mainMod .. "+ SHIFT + j", hl.dsp.window.move({ direction = "down" }))
 -- Move active window to workspace with mainMod + SHIFT + [0-9]
 for i = 1, 10 do
 	local key = i % 10 -- 10 maps to key 0
-	hl.bind(mainMod .. "+" .. key, hl.dsp.focus({ workspace = i , on_current_monitor = true }))
-	hl.bind(mainMod .. "+ SHIFT + " .. key, hl.dsp.window.move({ workspace = i }))
+	hl.bind(mainMod .. "+" .. key, hl.dsp.focus({ workspace = i, on_current_monitor = true }))
+	hl.bind(mainMod .. "+ SHIFT + " .. key, hl.dsp.window.move({ workspace = i, follow = false }))
 end
 
 -- Move/resize windows with mainMod + LMB/RMB and dragging
