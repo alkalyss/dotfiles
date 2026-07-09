@@ -42,16 +42,6 @@ zinit light zsh-users/zsh-completions
 zinit light Aloxaf/fzf-tab
 
 
-## PATH
-if ! [[ "${PATH}" =~ "^${HOME}/.local/bin" ]]; then
-	export PATH="$HOME/.local/bin:$PATH"
-fi
-
-if ! [[ "${PATH}" =~ "^${HOME}/.dotnet/tools" ]]; then
-	export PATH="$HOME/.dotnet/tools:$PATH"
-fi
-
-
 ## HISTORY
 HISTFILE="${ZDOTDIR:-${HOME}/.config/zsh}/.zsh_history"
 HISTSIZE='64000'
@@ -74,6 +64,7 @@ setopt pushd_ignore_dups	# Don't push duplicates to the directory stack.
 
 
 ## MISC OPTIONS
+unsetopt PROMPT_SP			# Something about improperly terminated lines.
 setopt noflowcontrol		# Nobody need flow control anymore. Troublesome feature.
 setopt extendedGlob			# extended globbing, awesome!
 setopt promptsubst			# Turn on command substitution in the prompt (and parameter expansion and arithmetic expansion).
