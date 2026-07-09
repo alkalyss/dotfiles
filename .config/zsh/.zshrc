@@ -145,4 +145,13 @@ function zle-keymap-select {
 zle -N zle-keymap-select
 precmd_functions+=(zle-keymap-select)
 
+# Allow yazi to change cwd when exiting
+function y() {
+	local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd"
+	command rm -f -- "$tmp"
+}
+
 eval "$(zoxide init --cmd cd zsh)"
