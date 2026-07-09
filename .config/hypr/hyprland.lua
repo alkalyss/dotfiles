@@ -1,5 +1,5 @@
-TERMINAL = "alacritty"
-BROWSER = "vivaldi"
+TERMINAL = os.getenv("TERMINAL")
+BROWSER = os.getenv("BROWSER")
 FILEMANAGER = "thunar"
 MAILCLIENT = "thunderbird"
 MENU = "rofi -show drun"
