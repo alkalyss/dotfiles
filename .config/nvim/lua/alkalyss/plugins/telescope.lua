@@ -22,29 +22,44 @@ return {
 
 		require('telescope').load_extension('ui-select')
 	end,
-	opts = {
-		pickers = {
-			buffers = {
-				mappings = {
-					i = {
-						["<C-D>"] = "delete_buffer",
-					},
-					n = {
-						["<C-D>"] = "delete_buffer",
-					},
+	opts = function()
+		local telescopeConfig = require("telescope.config")
+		local vimgrep_arguments = { unpack(telescopeConfig.values.vimgrep_arguments) }
+
+		table.insert(vimgrep_arguments, "--hidden")
+		table.insert(vimgrep_arguments, "--glob")
+		table.insert(vimgrep_arguments, "!**/.git/*")
+
+		return {
+			defaults = {
+				vimgrep_arguments = vimgrep_arguments,
+			},
+			pickers = {
+				find_files = {
+					find_command = { "rg", "--files", "--hidden", "--glob", "!**/.git/*", },
+				},
+				buffers = {
+					mappings = {
+						i = {
+							["<C-D>"] = "delete_buffer",
+						},
+						n = {
+							["<C-D>"] = "delete_buffer",
+						},
+					}
 				}
+			},
+			extensions = {
+				["ui-select"] = {
+					require('telescope.themes').get_dropdown()
+				},
+				fzf = {
+					fuzzy = true,
+					override_generic_sorter = true,
+					override_file_sorter = true,
+					case_mode = "smart_case",
+				},
 			}
-		},
-		extensions = {
-			["ui-select"] = {
-				require('telescope.themes').get_dropdown()
-			},
-			fzf = {
-				fuzzy = true,
-				override_generic_sorter = true,
-				override_file_sorter = true,
-				case_mode = "smart_case",
-			},
 		}
-	},
+	end,
 }

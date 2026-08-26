@@ -1,0 +1,14 @@
+{
+  "runtime" : {
+      "version" : "LuaJIT"
+  },
+  "workspace" : {
+    "ignoreDir" : [
+      ".deps",
+      "build",
+      "test"
+    ],
+    "preloadFileSize": 1000,
+    "checkThirdParty" : "Disable"
+  }
+}
