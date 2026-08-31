@@ -41,12 +41,12 @@
     "clock": {
         "interval": 1,
         "tooltip": false,
-        "format": " {:%H:%M | %a %d/%m/%y}",
-        "format-alt": " {:%H:%M:%S | %A %d/%B/%Y}"
+        "format": "  {:%H:%M | %a %d/%m/%y}",
+        "format-alt": "  {:%H:%M:%S | %A %d/%B/%Y}"
     },
     "cpu": {
         "interval": 2,
-        "format": " {usage}%",
+        "format": "  {usage}%",
         "tooltip": false
     },
     "idle_inhibitor": {
