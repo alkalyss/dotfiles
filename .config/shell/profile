@@ -11,6 +11,9 @@ export PATH="$HOME/.local/bin:$PATH"
 export PATH="$PATH:$HOME/.cargo/bin"
 # Add ~/.dotnet/tools to path
 export PATH="$HOME/.dotnet/tools:$PATH"
+# Add user ruby bin to path
+export GEM_HOME="$(gem env user_gemhome)"
+export PATH="$PATH:$GEM_HOME/bin"
 
 
 # Set locale
