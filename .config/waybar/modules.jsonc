@@ -25,7 +25,7 @@
         "format-icons": [" ", " ", " ", " ", " "]
     },
     "bluetooth": {
-        "controller": "public",
+        "controller": "workstation",
         "interval": 5,
         "format-disabled": "",
         "format": "󰂯",
