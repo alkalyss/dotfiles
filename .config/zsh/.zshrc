@@ -41,6 +41,9 @@ zinit light zsh-users/zsh-autosuggestions
 zinit light zsh-users/zsh-completions
 zinit light Aloxaf/fzf-tab
 
+# Syncronize tmux and zsh clipboard buffer
+ZSH_SYSTEM_CLIPBOARD_METHOD="tmux"
+zinit light kutsan/zsh-system-clipboard
 
 ## HISTORY
 HISTFILE="${ZDOTDIR:-${HOME}/.config/zsh}/.zsh_history"
@@ -146,3 +149,7 @@ function y() {
 }
 
 eval "$(zoxide init --cmd cd zsh)"
+
+# make `direnv` silent
+export DIRENV_LOG_FORMAT=
+eval "$(direnv hook zsh)"
