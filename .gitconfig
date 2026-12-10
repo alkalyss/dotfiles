@@ -214,9 +214,14 @@
 [mergetool]
 	keepBackup = false
 
-[merge]
-	tool = unityyamlmerge
+; [merge]
+; 	tool = unityyamlmerge
 
 [mergetool "unityyamlmerge"]
 	trustExitCode = false
-	cmd = "/home/alkinoos/Unity/Hub/Editor/6000.3.11f1/Editor/Data/Tools/UnityYAMLMerge" merge -p "$BASE" "$REMOTE" "$LOCAL""$MERGED"
+	cmd = "/home/alkinoos/Unity/Hub/Editor/6000.3.11f1/Editor/Data/Tools/UnityYAMLMerge" merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"
+
+[merge "unityyamlmerge"]
+	name = Unity Smart Merge
+	driver = "/home/alkinoos/Unity/Hub/Editor/6000.3.11f1/Editor/Data/Tools/UnityYAMLMerge" merge -h -p --force --fallback none %O %B %A %A
+	recursive = binary
