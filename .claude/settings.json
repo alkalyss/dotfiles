@@ -1,0 +1,154 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:8787/w/claude",
+    "_CLAUDE_CODE_ASSUME_FIRST_PARTY_BASE_URL": "1",
+    "ENABLE_TOOL_SEARCH": "auto"
+  },
+  "permissions": {
+    "defaultMode": "plan"
+  },
+  "model": "claude-fable-5-2",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/home/alkinoos/.local/share/caveman-blocks/bin/caveman-blocks hook --harness claude",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "'/home/alkinoos/.caveman/bin/caveman-proxy' native-hook claude --adapter '/home/alkinoos/.caveman/cli/lib/node_modules/@caveman-ai/cli/dist/native-hook-fast.js' --node '/usr/bin/node'",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "bash /home/alkinoos/.claude/statusline-command.sh"
+  },
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "high"
+    }
+  },
+  "askUserQuestionTimeout": "never",
+  "skipWorkflowUsageWarning": true,
+  "theme": "auto",
+  "editorMode": "normal",
+  "preferredNotifChannel": "auto",
+  "remoteControlAtStartup": false,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": false
+}
